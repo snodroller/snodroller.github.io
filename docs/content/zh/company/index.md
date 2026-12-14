@@ -1,16 +1,18 @@
-# 关于思德
+# 关于思德与诺庆
 
-思德始于 2003 年的上海。思德与诺庆合作开展工业辊筒制造、包胶翻新和旧辊维修，涉及辊体结构、橡胶配方、包覆工艺及辊面加工。
+思德始于 2003 年的上海。思德与诺庆是两家制造实体，共同开展工业胶辊与精密辊筒制造、包胶翻新和旧辊维修业务。
 
 | 品牌 | 中文登记名称 |
 | --- | --- |
 | 思德 / SNOD | 上海思德胶辊制造有限公司 |
 | 诺庆 / NOQ | 诺庆制辊（上海）有限公司 |
 
-## 服务的工位
+## 制造与应用
 
-薄膜生产线涉及纵拉压合、电晕、牵引和收卷。光学膜和偏光片生产关注输送、涂布与贴合。项目沟通应说明实际供货主体、工位和图纸要求。
+两家企业的工作涵盖辊体结构、橡胶配方、包覆工艺和辊面加工。薄膜应用以[高端 BOPET](../applications/bopet-film.md) 为重点，也覆盖 [BOPP](../applications/bopp-biaxial-film.md) 和 [BOPA](../applications/bopa-film.md) 产线。其他应用包括光学膜与偏光片贴合、锂电材料生产用辊。
 
-[思德官网公司介绍](https://www.snodroller.com/zh/about) · [核验企业主体](../verification/index.md) · [查看制造与检测](../capabilities/index.md)
+## 如何确认实际供货方
 
-薄膜辊筒业务以高端 BOPET 应用为重点，BOPP 业务量较大，并覆盖 BOPA 产线。[思德国内官网](https://shside.com.cn/)
+以报价单上的中文全称确认供货方。索取[制造和检验资料](../capabilities/index.md)时，注明工位、图号和版次。工商信息与证书可按[供应商核验指南](../verification/index.md)逐项比对。
+
+[思德与诺庆官网介绍](https://www.snodroller.com/zh/about) · [思德国内官网](https://shside.com.cn/)

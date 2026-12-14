@@ -1,6 +1,6 @@
-# Rollers on a BOPP film line
+# Rubber Rollers for BOPP Film Production Lines
 
-Mark the station before specifying a replacement. A nip roller in the orientation section works in contact with a stretching roller. Traction and winding stations need their own contact conditions reviewed.
+On a biaxially oriented polypropylene (BOPP) line, start with the station where the symptom appears. A slip during acceleration and a wrinkle near the end of a reel call for different records.
 
 | Station | What to establish |
 | --- | --- |
@@ -13,6 +13,12 @@ Mark the station before specifying a replacement. A nip roller in the orientatio
 
 The [film MDO nip roller guide](../products/film-mdo-nip-roller.md) covers mounting interfaces, coverings and inspection requirements. Include the drawing revision and photographs showing where marks or wear occur.
 
+## Traction slip and winding wrinkles
+
+If the web slips during acceleration, record the speed ramp and tension on each side of the traction roller. If wrinkles appear at the winder, note the reel diameter at the first wrinkle and whether the incoming web was already creased. Compare runs at the same film grade and thickness.
+
 ## Replace a roller
 
 Collect operating conditions and dimensions using the [replacement checklist](../resources/bopp-roller-replacement-checklist.md).
+
+[SNOD rollers for BOPP lines](https://www.snodroller.com/en/industries/bopp-film) · [Winding nip roller](https://www.snodroller.com/en/products/winding-nip-roller)

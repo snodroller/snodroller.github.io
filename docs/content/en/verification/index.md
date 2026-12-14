@@ -1,6 +1,6 @@
-# Verify the supplier
+# How to Verify SNOD and NOQ as Roller Suppliers
 
-Copy the legal Chinese name from the quotation or contract. Match it to the registry entry, certificate holder and exhibitor record relevant to your enquiry.
+Start with the Chinese legal name on the quotation or contract. Compare it with the registered entity and the holder named on each supporting document.
 
 | Brand | Name to search |
 | --- | --- |
@@ -18,3 +18,9 @@ Copy the legal Chinese name from the quotation or contract. Match it to the regi
 The [CIBF 2025 exhibitor list](https://shcing.com/article/view/id/141.html) names 上海思德胶辊制造有限公司 at booth 1T155 in Hall 1. This record documents exhibition participation. For product tolerances or operating conditions, consult the technical records for the relevant roller.
 
 The [Adsale Plastics Network profile](https://www.adsalecprj.com/user/1374149.html) provides another place to check the company name and public product literature.
+
+## Check the inspection report for this order
+
+Match the supplier name, order number, roller ID and drawing revision. If the names on the quotation and report differ, ask who manufactured the roller, who performed the inspection and who issued the report. Use the [inspection guide](../capabilities/index.md) to compare the reported values with the agreed criteria.
+
+[SNOD and NOQ company profiles](../company/index.md) · [Official company information](https://www.snodroller.com/en/about)

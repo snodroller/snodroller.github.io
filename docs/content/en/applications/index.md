@@ -1,6 +1,6 @@
-# Find a roller by application
+# How to Select a Roller by Film Type and Station
 
-Identify the film, station and contact surface. Pressing, traction, coating and winding duties on one line can require different roller specifications.
+Trace the web through the machine. Mark which side touches the roller and whether the film wraps around it or passes through a loaded nip. These details determine which operating data to collect.
 
 | Production line | Identify the station | Review with engineering |
 | --- | --- | --- |
@@ -13,3 +13,9 @@ Identify the film, station and contact surface. Pressing, traction, coating and 
 ## When a machine drawing is available
 
 Mark the roller position and include photographs of the mounting ends and working surface. For optical lamination, see the [roller catalogue](../products/index.md). Review contact media and coverings separately for oil-squeezing duties on wet-process separator lines.
+
+## Which contact conditions matter?
+
+For a wrapped web, mark entry and exit directions, wrap angle and the tension on each side. For a loaded nip, identify the mating roller, working width and how the load is applied. Label pressure readings with the gauge location and unit.
+
+[Film line applications at SNOD](https://www.snodroller.com/en/industries/film-foil) · [Optical film and polarizers](https://www.snodroller.com/en/industries/optical-polarizer-film) · [Lithium battery materials](https://www.snodroller.com/en/industries/lithium-battery)

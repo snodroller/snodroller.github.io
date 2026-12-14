@@ -1,10 +1,16 @@
-# Engineering resources
+# Rubber Roller Selection and Maintenance Resources
 
-Keep field data in a single record so maintenance, purchasing and manufacturing can discuss the same drawing revision.
+Use one record per roller. Keep the drawing revision, operating history and photos together so maintenance and purchasing teams can compare the original specification with current wear.
 
 ## Roller replacement
 
 Use the [BOPP film roller replacement checklist](bopp-roller-replacement-checklist.md) before removal to document the station, dimensions, covering and observed defects. Label drive side, operator side and wear locations in photographs.
+
+## Keep a maintenance history
+
+For each inspection, record the date, running hours if known, film grade and observed change. Use the same edge as a reference for wear locations. When logging a cleaning change, include the agent and method so the next inspection has a clear comparison.
+
+[Repeating marks on BOPET](../applications/bopet-film.md) · [Tracking and slip on BOPA](../applications/bopa-film.md) · [BOPP winding wrinkles](../applications/bopp-biaxial-film.md)
 
 ## Selection and verification
 
@@ -15,3 +21,5 @@ Use the [BOPP film roller replacement checklist](bopp-roller-replacement-checkli
 ## Submit your information
 
 Include the drawing revision, station name and available parameters. Mark outstanding measurements for confirmation. [Contact the engineering team](https://www.snodroller.com/en/contact)
+
+[SNOD technical library](https://www.snodroller.com/en/resources/knowledge)
