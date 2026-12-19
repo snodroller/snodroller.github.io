@@ -1,4 +1,4 @@
-# Liquid Silicone MDO Nip Rollers for Film Stretching
+# Liquid Silicone MDO Nip Roller for Film Stretching
 
 In machine-direction orientation (MDO), the nip roller presses film against a stretching roller. SNOD casts the liquid silicone cover in one piece. The required profile and hardness depend on the film, machine and load.
 
@@ -27,3 +27,5 @@ This guide covers a film stretching nip. A wet-process battery separator MDO oil
 [High-end BOPET film marks](../applications/bopet-film.md) · [BOPP line positions](../applications/bopp-biaxial-film.md)
 
 [SNOD product description](https://www.snodroller.com/en/products/mdo-nip-roller) · [BOPP replacement checklist](../resources/bopp-roller-replacement-checklist.md) · [Send an engineering enquiry](https://www.snodroller.com/en/contact)
+
+[Check silicone rubber roller release and cleaning conditions](silicone-rubber-rollers.md)

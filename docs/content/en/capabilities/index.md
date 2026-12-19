@@ -1,4 +1,4 @@
-# Rubber Roller Manufacturing and Inspection
+# What to Check With an Industrial Roller Manufacturer
 
 A finished diameter alone cannot describe a rubber roller. The drawing sets the mounting interfaces and surface profile. The working temperature, load and contact media guide the choice of cover.
 
@@ -20,3 +20,5 @@ Match the roller or drawing number, revision and date. For each measurement, che
 For hardness, compare readings on the same scale. For runout, check the support arrangement, reference axis and measurement locations. Keep the readings at both ends and the center identifiable in the report.
 
 [SNOD manufacturing capabilities](https://www.snodroller.com/en/capabilities) · [Review MDO nip roller requirements](../products/film-mdo-nip-roller.md)
+
+[Precision rubber roller measurements](../products/precision-rubber-rollers.md) · [Core and cover inspection](../products/rubber-covered-rollers.md)

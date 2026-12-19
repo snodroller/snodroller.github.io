@@ -19,3 +19,5 @@
 试膜前约定膜级、线速、取样位置和检视光照条件。换辊前后各留一份带标识的膜样。
 
 [思德官网 BOPET 产线用辊](https://www.snodroller.com/zh/industries/bopet-film) · [检验记录核对方法](../capabilities/index.md)
+
+[核对精密胶辊验收公差](../products/precision-rubber-rollers.md)

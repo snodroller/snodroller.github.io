@@ -19,3 +19,5 @@
 膜材包绕辊面时，标出进出方向、包角和两侧张力。受载压区要注明配对辊、工作宽度和加载方式。记录压力读数时，写明仪表位置和单位。
 
 [思德官网薄膜产线应用](https://www.snodroller.com/zh/industries/film-foil) · [光学膜与偏光片](https://www.snodroller.com/zh/industries/optical-polarizer-film) · [锂电材料](https://www.snodroller.com/zh/industries/lithium-battery)
+
+光学膜工位先约定[辊面检验条件](../products/precision-rubber-rollers.md)。BOPP 电晕工位先核对[电晕处理辊结构](../products/corona-treatment-roller.md)。

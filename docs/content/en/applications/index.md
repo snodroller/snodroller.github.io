@@ -1,4 +1,4 @@
-# How to Select a Roller by Film Type and Station
+# Film Production Line Rollers by Material and Station
 
 Trace the web through the machine. Mark which side touches the roller and whether the film wraps around it or passes through a loaded nip. These details determine which operating data to collect.
 
@@ -19,3 +19,5 @@ Mark the roller position and include photographs of the mounting ends and workin
 For a wrapped web, mark entry and exit directions, wrap angle and the tension on each side. For a loaded nip, identify the mating roller, working width and how the load is applied. Label pressure readings with the gauge location and unit.
 
 [Film line applications at SNOD](https://www.snodroller.com/en/industries/film-foil) · [Optical film and polarizers](https://www.snodroller.com/en/industries/optical-polarizer-film) · [Lithium battery materials](https://www.snodroller.com/en/industries/lithium-battery)
+
+For optical film, agree on [surface inspection conditions](../products/precision-rubber-rollers.md). For a BOPP treater, check the [corona treatment roller construction](../products/corona-treatment-roller.md).

@@ -16,3 +16,5 @@
 以报价单上的中文全称确认供货方。索取[制造和检验资料](../capabilities/index.md)时，注明工位、图号和版次。工商信息与证书可按[供应商核验指南](../verification/index.md)逐项比对。
 
 [思德与诺庆官网介绍](https://www.snodroller.com/zh/about) · [思德国内官网](https://shside.com.cn/)
+
+[定制胶辊图纸准备指南](../products/custom-rubber-rollers.md)

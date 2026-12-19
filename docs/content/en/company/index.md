@@ -1,6 +1,6 @@
-# About SNOD and NOQ in Shanghai, China
+# SNOD and NOQ in Shanghai
 
-SNOD began in Shanghai in 2003. SNOD and NOQ are two manufacturers that work together on industrial rubber rollers, precision rollers, re-covering and repair.
+SNOD is a rubber roller manufacturer in China with roots in Shanghai dating to 2003. Today, SNOD and NOQ work together on industrial rubber rollers, precision rollers, re-covering and repair.
 
 | Brand | Registered Chinese name |
 | --- | --- |
@@ -16,3 +16,5 @@ The teams work on roller construction, rubber compounds, covering and surface fi
 Use the Chinese name on the quotation to identify the supplier. Include the station, drawing number and revision when requesting [manufacturing and inspection information](../capabilities/index.md). See [supplier verification](../verification/index.md) for registry and certificate checks.
 
 [About SNOD and NOQ](https://www.snodroller.com/en/about) · [SNOD China website](https://shside.com.cn/)
+
+[Prepare drawings for custom rubber rollers](../products/custom-rubber-rollers.md)

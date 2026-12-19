@@ -1,19 +1,23 @@
 # Industrial Rubber Rollers for Film Lines
 
-SNOD manufactures rollers for BOPET, BOPP and BOPA film lines. Compare MDO nip, traction and winding rollers by how they contact the film.
+SNOD is a rubber roller manufacturer in Shanghai. Find the right industrial rubber roller for stretching, traction or winding on a BOPET, BOPP or BOPA film line.
 
 ## Products, applications and company information
 
-- [Browse roller types](products/index.md)\
+- [Compare rubber rollers](products/index.md)\
   MDO nip, corona treatment, laminating and coating rollers.
 - [Find a line application](applications/index.md)\
   Start with the film, station and contact conditions.
-- [Verify the supplier](verification/index.md)\
+- [Verify a rubber roller supplier](verification/index.md)\
   Registered names, certificate enquiries and exhibitor records.
+
+## Specifying a new roller
+
+For [custom rubber rollers](products/custom-rubber-rollers.md), start with the shaft ends, working width and load. Compare [rubber covered rollers](products/rubber-covered-rollers.md) by core condition and review [silicone rubber rollers](products/silicone-rubber-rollers.md) for film release. Check [SNOD and NOQ manufacturing information](company/index.md) before sending a drawing.
 
 ## Biaxially oriented film applications
 
-[High-end BOPET polyester film](applications/bopet-film.md) · [BOPP polypropylene film](applications/bopp-biaxial-film.md) · [BOPA nylon film](applications/bopa-film.md)
+[High-end BOPET film rollers](applications/bopet-film.md) · [BOPP film rollers](applications/bopp-biaxial-film.md) · [BOPA nylon film rollers](applications/bopa-film.md)
 
 ## Before replacing a rubber roller
 

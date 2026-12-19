@@ -1,11 +1,11 @@
-# Rubber Rollers for BOPP Film Production Lines
+# BOPP Film Rollers by Station
 
 On a biaxially oriented polypropylene (BOPP) line, start with the station where the symptom appears. A slip during acceleration and a wrinkle near the end of a reel call for different records.
 
 | Station | What to establish |
 | --- | --- |
 | MDO nip | Operating temperature, film speed, nip load, cover hardness scale and profile |
-| Corona treatment | Treater configuration, existing roller construction and film grade |
+| [Corona treatment roller](../products/corona-treatment-roller.md) | Treater configuration, existing roller construction and film grade |
 | Traction | Wrap angle, contact surface, running speed and any observed slip |
 | Winding | Winder type, roller position and tension when the defect appears |
 

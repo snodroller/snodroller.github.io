@@ -11,6 +11,10 @@
 - [核对供应商身份](verification/index.md)\
   登记名称、证书查询与展会记录。
 
+## 定制前先确认哪些条件
+
+[定制胶辊](products/custom-rubber-rollers.md)先确认轴端、工作宽度和载荷。评估[包胶辊](products/rubber-covered-rollers.md)翻新先看辊芯状态，选择[硅胶辊](products/silicone-rubber-rollers.md)还要看薄膜剥离性。发送图纸前可核对[思德与诺庆制造信息](company/index.md)。
+
 ## 双向拉伸薄膜应用
 
 [高端 BOPET 聚酯薄膜](applications/bopet-film.md) · [BOPP 聚丙烯薄膜](applications/bopp-biaxial-film.md) · [BOPA 尼龙薄膜](applications/bopa-film.md)

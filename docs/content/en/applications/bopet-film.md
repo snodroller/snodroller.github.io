@@ -1,4 +1,4 @@
-# Rubber Rollers for High-End BOPET Film Lines
+# BOPET Film Rollers and Repeating Surface Marks
 
 High-end biaxially oriented polyethylene terephthalate (BOPET) film is a focus for SNOD. When reviewing a surface mark, identify the film grade, thickness and contact side before comparing rollers.
 
@@ -19,3 +19,5 @@ Record the worn diameter separately from the required finished diameter. For sta
 For the trial, agree on film grade, speed, sample location and the inspection lighting. Keep a labelled sample from before and after the change.
 
 [SNOD rollers for BOPET lines](https://www.snodroller.com/en/industries/bopet-film) · [Inspection records](../capabilities/index.md)
+
+[Review precision rubber roller tolerances](../products/precision-rubber-rollers.md)

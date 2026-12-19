@@ -27,3 +27,5 @@
 [高端 BOPET 膜面压痕排查](../applications/bopet-film.md) · [BOPP 工位指南](../applications/bopp-biaxial-film.md)
 
 [思德官网产品说明](https://www.snodroller.com/zh/products/mdo-nip-roller) · [BOPP 换辊检查表](../resources/bopp-roller-replacement-checklist.md) · [向工程团队询价](https://www.snodroller.com/zh/contact)
+
+[硅胶辊剥离性与清洗条件](silicone-rubber-rollers.md)

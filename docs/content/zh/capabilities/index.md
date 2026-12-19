@@ -20,3 +20,5 @@
 对比硬度时，先核对标尺是否一致。对比跳动时，核对支承方式、基准轴线和测量位置。报告中的两端与中部读数应能对应到各自测点。
 
 [官网工厂与制造介绍](https://www.snodroller.com/zh/capabilities) · [查看 MDO 压辊选型要求](../products/film-mdo-nip-roller.md)
+
+[精密胶辊测量方法](../products/precision-rubber-rollers.md) · [辊芯和胶层检查](../products/rubber-covered-rollers.md)
